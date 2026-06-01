@@ -194,8 +194,6 @@ inventory_available_quantity
 
 ---
 
-## Interview Talking Points
-
 1. **Why OpenTelemetry over Spring Sleuth?** Spring Cloud Sleuth is deprecated in Spring Boot 3+. OTel is the vendor-neutral standard supported by Jaeger, Zipkin, Datadog, New Relic — one instrumentation, multiple backends.
 
 2. **Trace propagation mechanism:** W3C TraceContext standard — `traceparent` header carries `traceId:spanId:flags`. WebClient auto-injects this header into downstream calls.
